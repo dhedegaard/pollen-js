@@ -5,7 +5,7 @@
   "private": false,
   "type": "module",
   "engines": {
-    "node": "24",
+    "node": "26",
     "npm": ">=9"
   },
   "scripts": {
